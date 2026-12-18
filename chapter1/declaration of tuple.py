@@ -1,0 +1,6 @@
+name=input("enter name")
+age=input("enter age")
+address=input("enter address")
+college=input("enter college")
+member=(name,age,address,college)
+print("tuple=",member)
